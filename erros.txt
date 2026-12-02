@@ -1,0 +1,12 @@
+Erros no js:
+Erro linha 1: está faltando o async na função;
+Erro na linha 2:  id está com letra maiuscula;
+Erro linha 5: ta faltando o aweit antes do fetch;
+Erro linha 7: falta o ponto de exclamação para identificar o erro;
+Erro linha 11: ta faltando o aweit antes de resposta.json, e os parenteses ao final ();
+Erro linha 13: a propriedade ta com nome errado, "titulo" precisa estar em inglês;
+Erro linha 15: não foi criada uma váriavel para "erro";
+
+Erros no html:
+A linguagem está em inglês;
+O script não está lincado;
